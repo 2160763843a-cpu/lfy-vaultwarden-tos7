@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Vaultwarden（社区打包版）"
+auth = "LFY"
+descript = "轻量级自托管密码管理服务端（Rust 编写），兼容 Bitwarden 官方桌面端、移动端与浏览器扩展客户端，支持个人密码库、附件、Send 与双因素认证，所有加密数据均保存在您的本地 NAS 中。本应用由第三方开发者基于开源项目 Vaultwarden（AGPL-3.0 许可证）打包，非官方出品，且与 Bitwarden, Inc. 无关联。上游项目：https://github.com/dani-garcia/vaultwarden"
+release_note = "1. 首次发布 1.38.0，原样引用官方 Docker Hub 多架构镜像 vaultwarden/server:1.38.0（支持 x86_64 / aarch64）。</br>2. 默认以非 root 用户（UID/GID 1000:1000）运行，数据持久化至应用数据目录，内置 /alive 健康检查。"
+important = "需先在 TOS 应用中心安装并启用 DockerEngine。默认映射端口 18200（独立应用认证）；浏览器 Web Vault 的 Web Crypto API 及公网访问需配置 HTTPS 反向代理。创建首个账号后，强烈建议将环境变量 SIGNUPS_ALLOWED 设为 false 以关闭公开注册。"
+
+[zh-hk]
+name = "Vaultwarden（社群打包版）"
+auth = "LFY"
+descript = "輕量級自託管密碼管理伺服器（Rust 編寫），相容 Bitwarden 官方桌面端、行動端與瀏覽器擴充功能用戶端，支援個人密碼庫、附件、Send 與雙因素驗證，所有加密資料均儲存在您的本地 NAS 中。本應用由第三方開發者基於開源專案 Vaultwarden（AGPL-3.0 授權條款）打包，非官方出品，且與 Bitwarden, Inc. 無關聯。上游專案：https://github.com/dani-garcia/vaultwarden"
+release_note = "1. 首次發佈 1.38.0，原樣引用官方 Docker Hub 多架構映像 vaultwarden/server:1.38.0（支援 x86_64 / aarch64）。</br>2. 預設以非 root 使用者（UID/GID 1000:1000）執行，資料持久化至應用資料目錄，內建 /alive 健康檢查。"
+important = "需先在 TOS 應用中心安裝並啟用 DockerEngine。預設對應連接埠 18200（獨立應用認證）；瀏覽器 Web Vault 的 Web Crypto API 及公網存取需設定 HTTPS 反向代理。建立首個帳號後，強烈建議將環境變數 SIGNUPS_ALLOWED 設為 false 以關閉公開註冊。"
+
+[en-us]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[ko-kr]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[ja-jp]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[de-de]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[fr-fr]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[it-it]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[es-es]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[hu-hu]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[pl-pl]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[tr-tr]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[ru-ru]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[pt-pt]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[cs-cz]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[da-dk]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[nl-nl]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[nb-no]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[sv-se]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[el-gr]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[ro-ro]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[th-th]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[vi-vn]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[id-id]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[ar-sa]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."
+
+[he-il]
+name = "Vaultwarden (Community)"
+auth = "LFY"
+descript = "A lightweight, self-hosted password manager server written in Rust and compatible with Bitwarden clients (desktop, mobile, browser extensions, and bundled Web Vault), keeping all encrypted vault data on your local NAS. Unofficial third-party package based on the open-source Vaultwarden project (AGPL-3.0 License). Not affiliated with Bitwarden, Inc. Upstream: https://github.com/dani-garcia/vaultwarden"
+release_note = "1. Initial release 1.38.0, unmodified packaging of the official Docker Hub multi-arch image vaultwarden/server:1.38.0 (x86_64 / aarch64).</br>2. Runs as non-root user (UID/GID 1000:1000) with persistent local storage and built-in /alive healthcheck."
+important = "Requires DockerEngine to be installed and enabled from the TOS App Center. Exposed on port 18200 with Vaultwarden's own authentication. Configure an HTTPS reverse proxy for public access and full Web Vault / Bitwarden client support (browser Web Crypto API requires HTTPS). Set SIGNUPS_ALLOWED=false after creating your first account to disable open registrations."

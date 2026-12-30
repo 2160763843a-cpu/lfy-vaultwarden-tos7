@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  lfy-vaultwarden:
+    image: vaultwarden/server:1.38.0
+    container_name: lfy-vaultwarden
+    restart: unless-stopped
+    user: "1000:1000"
+    ports:
+      - "18200:8080"
+    volumes:
+      - ./data:/data
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      - ROCKET_PORT=8080
+    healthcheck:
+      test: ["CMD", "/healthcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18200
+    protocol: http

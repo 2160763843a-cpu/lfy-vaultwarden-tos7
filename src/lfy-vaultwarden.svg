@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Original community package icon for lfy-vaultwarden (TerraMaster TOS 7).
+  Geometric circular safe vault door with keyhole and community container badge.
+  Independent original artwork; not affiliated with Bitwarden, Inc.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Vaultwarden Community Package">
+  <rect x="34" y="156" width="28" height="52" rx="8" fill="#14B8A6"/>
+  <rect x="34" y="272" width="28" height="52" rx="8" fill="#14B8A6"/>
+  <circle cx="240" cy="240" r="186" fill="#134E4A" stroke="#14B8A6" stroke-width="20"/>
+  <circle cx="240" cy="240" r="144" fill="none" stroke="#2DD4BF" stroke-width="6" stroke-dasharray="18 14"/>
+  <line x1="156" y1="156" x2="324" y2="324" stroke="#99F6E4" stroke-width="14" stroke-linecap="round"/>
+  <line x1="324" y1="156" x2="156" y2="324" stroke="#99F6E4" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="240" cy="240" r="88" fill="none" stroke="#5EEAD4" stroke-width="14"/>
+  <circle cx="240" cy="240" r="54" fill="#0D9488" stroke="#CCFBF1" stroke-width="10"/>
+  <circle cx="240" cy="228" r="13" fill="#F0FDFA"/>
+  <path d="M233 238 L247 238 L251 264 L229 264 Z" fill="#F0FDFA"/>
+  <g transform="translate(392 392)">
+    <circle cx="0" cy="0" r="68" fill="#0F766E" stroke="#F0FDFA" stroke-width="10"/>
+    <path d="M0 -34 L30 -17 L0 0 L-30 -17 Z" fill="#CCFBF1"/>
+    <path d="M-30 -17 L0 0 L0 34 L-30 17 Z" fill="#5EEAD4"/>
+    <path d="M30 -17 L0 0 L0 34 L30 17 Z" fill="#2DD4BF"/>
+  </g>
+</svg>
