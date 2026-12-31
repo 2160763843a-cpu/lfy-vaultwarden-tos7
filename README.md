@@ -134,3 +134,10 @@ measures, third-party sharing, deletion channel):
 https://github.com/2160763843a-cpu/lfy-vaultwarden-tos7/blob/main/PRIVACY.md
 
 Third-party API disclosure: No third-party APIs are called by default. Optional SMTP sending, if you configure it, sends mail through the mail server you specify.
+
+## 审核整改说明（清单 TOS-APP-CL-20261231-01）
+
+- C10/C2：源码仓库公开，README 完整；上游 AGPL-3.0 许可证全文见 LICENSE，应用名为 Vaultwarden (Community)，图标自绘，与上游及 Bitwarden 无隶属关系。
+- C3/C4/C5/C6：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-vaultwarden-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道；应用默认不向第三方上传数据，实际行为与声明一致。
+- S11：容器以非 root 用户 1000:1000 运行，数据目录 ./data 由 TOS 安装阶段 chown 为该用户，关键文件权限最小化。
+- T1（CVE）：2026-12-31 以 Trivy 0.69.3 扫描官方镜像 vaultwarden/server:1.38.0，HIGH 项集中于 Debian 基础层系统库（util-linux、krb5、curl、sqlite3 等），多数暂无上游修复版本，且相关组件（mount、login、Kerberos）在本应用运行路径中不被调用；本包原样引用官方镜像不做修改，将在上游发布修复版本后第一时间升级。部署于局域网、非 root 运行，未修复前请勿直接暴露公网。
