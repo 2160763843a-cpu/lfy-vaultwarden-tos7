@@ -126,3 +126,11 @@ cd lfy-vaultwarden
 - **上游软件许可证**：上游项目 **Vaultwarden**（<https://github.com/dani-garcia/vaultwarden>）采用 **GNU Affero General Public License v3.0 (AGPL-3.0)** 开源，完整未删节的 GNU AGPL-3.0 许可证全文附于 [LICENSE](./LICENSE)。
 - **未修改原样分发声明**：本应用仅通过 `docker-compose.yml` 引用 Docker Hub 官方发布的 `vaultwarden/server:1.38.0` 镜像，未修改或重新编译任何上游 Vaultwarden 代码；对应上游源码可在 <https://github.com/dani-garcia/vaultwarden>（tag `1.38.0`）与 <https://github.com/dani-garcia/bw_web_builds> 获取。
 - **非关联与商标声明**：本应用与上游 Vaultwarden 项目均与 Bitwarden 或 Bitwarden, Inc. 无关联。
+
+## Privacy Policy
+
+Privacy policy (data stored on your NAS, retention, user rights, security
+measures, third-party sharing, deletion channel):
+https://github.com/2160763843a-cpu/lfy-vaultwarden-tos7/blob/main/PRIVACY.md
+
+Third-party API disclosure: No third-party APIs are called by default. Optional SMTP sending, if you configure it, sends mail through the mail server you specify.
