@@ -141,3 +141,7 @@ Third-party API disclosure: No third-party APIs are called by default. Optional 
 - C3/C4/C5/C6：隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-vaultwarden-tos7/blob/main/PRIVACY.md），覆盖保存期、用户权利、安全措施、第三方共享与删除渠道；应用默认不向第三方上传数据，实际行为与声明一致。
 - S11：容器以非 root 用户 1000:1000 运行，数据目录 ./data 由 TOS 安装阶段 chown 为该用户，关键文件权限最小化。
 - T1（CVE）：2026-12-31 以 Trivy 0.69.3 扫描官方镜像 vaultwarden/server:1.38.0，HIGH 项集中于 Debian 基础层系统库（util-linux、krb5、curl、sqlite3 等），多数暂无上游修复版本，且相关组件（mount、login、Kerberos）在本应用运行路径中不被调用；本包原样引用官方镜像不做修改，将在上游发布修复版本后第一时间升级。部署于局域网、非 root 运行，未修复前请勿直接暴露公网。
+
+### aarch64 审核整改说明（清单 TOS-APP-CL-20270101-01）
+
+2027-01-02 aarch64 版有条件批准上架，整改项 C10/C3/T1 与 x86_64 版相同：C10 源码仓库公开、README 完整；C3 隐私政策见 PRIVACY.md（https://github.com/2160763843a-cpu/lfy-vaultwarden-tos7/blob/main/PRIVACY.md）；T1 见上文 Trivy 0.69.3 扫描结论（官方镜像 vaultwarden/server:1.38.0 多架构同版，HIGH 集中于 Debian 基础层系统库、多数暂无上游修复且运行路径不调用相关组件，本包原样引用官方镜像，上游修复后第一时间升级，局域网非 root 运行、勿直接暴露公网）。下个版本提交时将引用本清单号复核。
